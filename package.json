@@ -1,0 +1,12 @@
+{
+  "name": "ticket-bot",
+  "version": "1.0.0",
+  "description": "Bot de ticket para Discord",
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "discord.js": "^14.23.2",
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2"
+  }
+}
